@@ -1,0 +1,7 @@
+aiogram>=3.13,<4
+aiosqlite>=0.20
+edge-tts>=6.1.12
+PyMuPDF>=1.24
+deep-translator>=1.11.4
+langdetect>=1.0.9
+mutagen>=1.47
